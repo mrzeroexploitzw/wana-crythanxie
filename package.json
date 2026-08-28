@@ -1,0 +1,20 @@
+{
+  "name": "thanxie-ai",
+  "version": "2.0.0",
+  "description": "THANXIE AI v2.0 \u2014 a professional Meta WhatsApp Business Platform assistant with 185 live command handlers, official Groups API integration, branded cards, registration, moderation, community, Pino Pino, premium and media services.",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/app.js",
+    "dev": "node --env-file-if-exists=.env --watch src/app.js",
+    "test": "node --test",
+    "check": "node --check src/app.js && node --check src/handlers/webhook.js && node --check src/handlers/messages.js && node --check src/services/commands/commandService.js && node --check src/services/meta/metaClient.js && node --check src/services/meta/groupClient.js && node --check src/services/community/groupStatsService.js",
+    "health": "node healthcheck.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "sharp": "^0.34.3"
+  }
+}
